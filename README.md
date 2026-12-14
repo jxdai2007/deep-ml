@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 0 problems · 0 labs · 2 math · 2 intuition
+**5** solved · 0 problems · 0 labs · 3 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-14 | [solution](math/0005-gradient-descent-updates) |
+| [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-14 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-14 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
