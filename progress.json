@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:47:35.680Z",
+  "generated_at": "2026-12-18T21:18:28.964Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -59,6 +59,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-14T03:47:35.055Z",
       "last_pushed_at": "2026-12-14T03:47:35.055Z"
+    },
+    "math:13": {
+      "kind": "math",
+      "id": "13",
+      "title": "Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/13",
+      "path": "math/0013-solving-linear-systems",
+      "first_solved_at": "2026-12-18T21:18:28.316Z",
+      "last_pushed_at": "2026-12-18T21:18:28.316Z"
     }
   }
 }
