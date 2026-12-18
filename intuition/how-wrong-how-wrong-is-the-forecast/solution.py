@@ -1,0 +1,13 @@
+import numpy as np
+def wrongness(forecast, actual):
+    # forecast, actual: temperatures, one per day
+    # return how wrong the forecast was (0 = perfect)
+    forecast = np.array(forecast)
+    actual = np.array(actual)
+    error = np.mean((actual - forecast) ** 2)
+    return np.sum(error)
+
+
+    
+
+    
